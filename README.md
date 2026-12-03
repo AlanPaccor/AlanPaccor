@@ -1,30 +1,157 @@
-<img alt="MasterHead" width=100% src="https://64.media.tumblr.com/5701fdb2bc1a6f54452c955f5532bddd/df79a0f1594d1667-db/s1280x1920/f225e33be8e797b1b3c7dd9e4cd2e169918b4ddb.gifv">
-<h1 align="center">Hi 👋, I'm Alan Paccor</h1>
-<h3 align="center">A passionate full-stack developer!</h3>
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/cae12fddd9d6982901d82580bdf321d81fb299141098ca1c2d4891870827bf17/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966">
 
-- 🔭 I’m currently working on improving my Java and Springboot skills
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=180&section=header&text=Alan%20Paccor&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-- 🌱 I’m currently learning **React, Tailwind, React Native, Typescript**
+<h3 align="center">Software Developer | Backend Engineering | Computer Science Student</h3>
 
-- 👯 I’m looking to collaborate on a **Marketing App**
-
-- 🤝 I’m looking for help with **Anything Out of The Ordinary**
-
-- 👨‍💻 All of my projects are available at [https://alanpaccor.xyz](https://alanpaccor.xyz/)
-
-- 💬 Ask me about **React, Tailwind**
-
-- 📫 How to reach me **alanpaccor@gmail.com**
-
-- 📄 Know about my experiences [https://alanpaccor.xyz](https://alanpaccor.xyz/)
-
-- ⚡ Fun fact **I've been playing soccer my whole life**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/alan paccor" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="alan paccor" height="30" width="40" /></a>
+<p align="center">
+  Building scalable applications, exploring system architecture, and turning ideas into software.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://alanpaccor.xyz">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="mailto:alanpaccor@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/AlanPaccor">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## About Me
+
+- Computer Science student at Kennesaw State University.
+- Associate degree in Computer Programming.
+- Focused on backend development and software engineering.
+- Currently improving my skills in Java, Spring Boot, PostgreSQL, and system design.
+- Interested in distributed systems, cloud infrastructure, automation, and self-hosted applications.
+- Linux enthusiast currently exploring Hyprland and Neovim.
+- Native Spanish speaker and fluent in English.
+- Outside of programming, I enjoy soccer, gaming, and building hardware projects.
+
+---
+
+## Currently Working On
+
+### Nexus
+A full-stack employee management application focused on backend architecture, RESTful APIs, database integration, and maintainable software design.
+
+**Stack:** Java, Spring Boot, PostgreSQL, React
+
+### Pizza Management System
+A full-stack application for managing customers, menus, orders, and payments. Developed the backend infrastructure and integrated it with the frontend.
+
+**Stack:** Java, Spring Boot, PostgreSQL, Supabase, React
+
+### Home Lab
+Exploring self-hosted infrastructure, network storage, Linux servers, and smart home automation.
+
+**Stack:** Linux, Raspberry Pi, Oracle Cloud
+
+### Autonomous Smart Drone
+An experimental drone project exploring computer vision, GPS navigation, remote processing, and autonomous flight.
+
+**Stack:** Python, Raspberry Pi, Betaflight
+
+---
+
+## Technologies & Tools
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cpp,c,python,js,ts&theme=dark"/>
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,maven&theme=dark"/>
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase&theme=dark"/>
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,bootstrap&theme=dark"/>
+</p>
+
+### Cloud & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,aws,gcp,raspberrypi,bash&theme=dark"/>
+</p>
+
+### Development Environment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=neovim,git,github,idea,vscode,arch&theme=dark"/>
+</p>
+
+---
+
+## Currently Learning
+
+- Advanced Java and Spring Boot
+- Software architecture and system design
+- REST API security and authentication
+- Database optimization
+- Docker and containerization
+- CI/CD pipelines
+- Distributed systems
+- Linux system administration
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=AlanPaccor&show_icons=true&theme=github_dark&hide_border=true"/>
+  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlanPaccor&layout=compact&theme=github_dark&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=AlanPaccor&theme=github-dark-blue&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlanPaccor&theme=github-compact&hide_border=true"/>
+</p>
+
+---
+
+## Education
+
+**Kennesaw State University**  
+Bachelor of Science in Computer Science — In Progress
+
+**Southern Crescent Technical College**  
+Associate of Applied Science in Computer Programming
+
+---
+
+## Connect With Me
+
+- Portfolio: [alanpaccor.xyz](https://alanpaccor.xyz)
+- Email: [alanpaccor@gmail.com](mailto:alanpaccor@gmail.com)
+- GitHub: [AlanPaccor](https://github.com/AlanPaccor)
+
+---
+
+<p align="center">
+  <i>Always building. Always learning. Always improving.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AlanPaccor&color=2563eb&style=flat-square&label=Profile+Views"/>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=100&section=footer"/>
