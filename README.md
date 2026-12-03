@@ -1,5 +1,8 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:312e81,100:0891b2&height=230&section=header&text=Alan%20Paccor&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Backend%20Developer&descSize=18&descAlignY=55"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=180&section=header&text=Alan%20Paccor&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+software+that+matters.;Java+%7C+Spring+Boot+%7C+PostgreSQL;Backend+Engineering+%26+System+Design;Linux+Enthusiast+%7C+Neovim+User" />
+</p>
 
 <h3 align="center">Software Developer | Backend Engineering | Computer Science Student</h3>
 
@@ -8,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://alanpaccor.xyz">
+  <a href="https://alanpaccor.com">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="mailto:alanpaccor@gmail.com">
@@ -132,9 +135,6 @@ An experimental drone project exploring computer vision, GPS navigation, remote 
 
 **Kennesaw State University**  
 Bachelor of Science in Computer Science — In Progress
-
-**Southern Crescent Technical College**  
-Associate of Applied Science in Computer Programming
 
 ---
 
