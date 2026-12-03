@@ -140,7 +140,7 @@ Bachelor of Science in Computer Science — In Progress
 
 ## Connect With Me
 
-- Portfolio: [alanpaccor.xyz](https://alanpaccor.xyz)
+- Portfolio: [alanpaccor.xyz](https://alanpaccor.com)
 - Email: [alanpaccor@gmail.com](mailto:alanpaccor@gmail.com)
 - GitHub: [AlanPaccor](https://github.com/AlanPaccor)
 
